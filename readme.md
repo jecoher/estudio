@@ -15,11 +15,9 @@ conectar()	                    conexion.py /
 crear_tablas()	                estructura.py /
 ingresar_categorias()	        datos.py /
 ingresar_datos()                datos.py /
-buscar_por_nombre()	            consultas.py
-ver_prod()	                    consultas.py
-ver_categorias()	            consultas.py
-listar_ordenados_stock()	    consultas.py
-actualizar()	                modificaciones.py
-eliminar()	                    modificaciones.py
-listar()	                    Eliminar: era una función de presentación.
-organizador()	                Eliminar: era parte del menú.
+buscar_por_nombre()	            consultas.py /
+ver_prod()	                    consultas.py /
+ver_categorias()	            consultas.py /
+listar_ordenados_stock()	    consultas.py /
+actualizar()	                modificaciones.py /
+eliminar()	                    modificaciones.py /

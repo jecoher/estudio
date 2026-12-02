@@ -6,6 +6,10 @@ def crear_tablas():
     '''
     conn, cursor = conectar()
     cursor.executescript('''
+    CREATE TABLE IF NOT EXISTS categorias (
+        id_categoria INTEGER PRIMARY KEY AUTOINCREMENT,
+        nombre_categoria TEXT NOT NULL UNIQUE
+    );
     CREATE TABLE IF NOT EXISTS productos (
         id_producto INTEGER PRIMARY KEY AUTOINCREMENT,
         nombre_producto TEXT NOT NULL UNIQUE,
@@ -14,13 +18,10 @@ def crear_tablas():
 
         FOREIGN KEY (id_categoria_asociada)
         REFERENCES categorias(id_categoria)
-    );
-
-    CREATE TABLE IF NOT EXISTS categorias (
-        id_categoria INTEGER PRIMARY KEY AUTOINCREMENT,
-        nombre_categoria TEXT NOT NULL UNIQUE
-    )
+        )
     ''')
+    cursor.close()
+    conn.close()
     print('Tabla creada exitosamente!')
     return True
 

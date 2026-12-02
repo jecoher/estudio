@@ -1,0 +1,1 @@
+eliminar_producto(3)
